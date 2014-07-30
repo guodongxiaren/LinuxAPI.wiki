@@ -1,4 +1,4 @@
-##open
+##open函数
 ###头文件：
 * sys/types.h
 * sys/stat.h
