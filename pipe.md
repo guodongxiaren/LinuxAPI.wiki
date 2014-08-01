@@ -17,6 +17,7 @@ int pipe(int pipefd[2]);
     0  成功
     -1 失败，并自动设置 errno
 ----
+----
 pipe2
 ----
 pipe2非POSIX标准，仅被Linux支持
