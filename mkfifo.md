@@ -1,4 +1,5 @@
-###概要
+创建一个命名管道
+###函数原型
 ```c
 #include <sys/types.h>
 #include <sys/stat.h>
