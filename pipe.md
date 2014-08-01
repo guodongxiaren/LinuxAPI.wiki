@@ -1,6 +1,9 @@
+创建一个管道，Linux系统中有pipe()和pipe2()两个函数。
+>Linux仅支持半双工管道
+
 pipe
 ----
-###概要
+###函数原型
 ```c
 #include <unistd.h>
 
@@ -13,11 +16,11 @@ int pipe(int pipefd[2]);
 ###返回值
     0  成功
     -1 失败，并自动设置 errno
-
+----
 pipe2
 ----
-
-###概要
+pipe2非POSIX标准，仅被Linux支持
+###函数原型
 ```c
 #include <unistd.h>
 #include <fcntl.h>
