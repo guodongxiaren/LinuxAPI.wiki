@@ -6,6 +6,8 @@
 
 ####文件操作
 ####进程控制
+* [fork](./fork)
+* [exec](./exec)
 ####进程通信
 * [pipe](./pipe)
 * [mkfifo](./mkfifo)
