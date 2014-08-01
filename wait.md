@@ -20,8 +20,8 @@ pid_t wait(int *status);
 |----|-----|----
 |**WIFEXITED**|wait if exited|子进程正常退出时返回真值
 |*WEXITSTATUS*|wait exit status|当上面宏为真时，返回子进程正常退出时状态
-|**WIFSIGNALED**|wait if signaled|子进程由于信号导致中断，返回真值
-|*WTERMSIG*|wait terminate signal|当上面宏为真时，返回导致子进程终止的信号类型
+|**WIFSIGNALED**|wait if signaled|子进程由于信号导致终止，返回真值
+|*WTERMSIG*|wait terminate signal|当上面宏为真时，返回终止子进程的信号类型
 |**WIFSTOPPED**|wait if stopped|
 |*WSTOPSIG*|wait stop signal|
 |**WIFCONTINUED**|wait if continued|
