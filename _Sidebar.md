@@ -8,6 +8,7 @@
 ####进程控制
 * [fork](./fork)
 * [exec](./exec)
+* [wait](./wait)
 
 ####进程通信
 * [pipe](./pipe)
