@@ -10,3 +10,5 @@ int open(const char* pathname,int flags,mode_t mode);
 int creat(const char* pathname,mode_t mode);
 ```
 >stat是status的缩写
+
+>fcntl是file control的缩写
