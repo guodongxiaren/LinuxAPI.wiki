@@ -5,6 +5,7 @@
 * 基于文件描述符
  * [open](open)
  * [read](read)
+ * [write](write)
 * 基于数据流
 
 ####文件操作
