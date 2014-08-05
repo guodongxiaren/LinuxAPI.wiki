@@ -2,8 +2,10 @@
 <img src=http://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/NewTux.svg/150px-NewTux.svg.png />
 </div>
 ####[文件I/O](文件I O)
-* [open](open)
-* [read](read)
+* 基于文件描述符
+ * [open](open)
+ * [read](read)
+* 基于数据流
 
 ####文件操作
 ####进程控制
