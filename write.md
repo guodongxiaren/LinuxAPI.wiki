@@ -6,6 +6,7 @@ ssize_t write(int fd, const void *buf, size_t count);
 ```
 ##参数
 参数同read函数
+
 |参数|描述|
 |:---:|----|
 |fd|文件描述符|
