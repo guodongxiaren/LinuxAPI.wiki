@@ -1,8 +1,9 @@
 <div align="center">
 <img src=http://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/NewTux.svg/150px-NewTux.svg.png />
 </div>
-####文件I/O
+####[文件I/O](文件IO)
 * [open](./open)
+* [read](read)
 
 ####文件操作
 ####进程控制
