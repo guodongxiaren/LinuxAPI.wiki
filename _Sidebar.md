@@ -10,13 +10,13 @@
  * [fopen](fopen)
  * [fclose](fclose)
 
-####文件操作
-####进程控制
+####[文件操作](文件操作)
+####[进程控制](进程控制)
 * [fork](fork)
 * [exec](exec)
 * [wait](wait)
 
-####进程通信
+####[进程通信](进程通信)
 * [pipe](pipe)
 * [mkfifo](mkfifo)
 
