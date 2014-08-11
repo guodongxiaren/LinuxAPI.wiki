@@ -7,6 +7,8 @@
  * [read](read)
  * [write](write)
 * 基于数据流
+ * [fopen](fopen)
+ * [fclose](fclose)
 
 ####文件操作
 ####进程控制
