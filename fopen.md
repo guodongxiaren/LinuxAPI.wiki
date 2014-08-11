@@ -13,7 +13,7 @@ FILE *freopen(const char *path, const char *mode, FILE *stream);
 
 ###mode
 |字符|描述|
-|:--:|----
+|:--|----
 |r|只读，文件必须已存在
 |r+|允许读写，文件必须已存在
 |w|只写，文件不存在在创建，已存在则覆盖原内容写入
