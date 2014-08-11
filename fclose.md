@@ -12,3 +12,5 @@ int fclose(FILE *fp);
 |:---:|----|
 |0|成功|
 |EOF|失败|
+失败时会设置适当`errno`的值。
+>EOF在stdio.h中定义，值为-1。
