@@ -1,5 +1,7 @@
 <div align="center">
+<a href="home">
 <img src=http://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/NewTux.svg/150px-NewTux.svg.png />
+</a>
 </div>
 ####[基本概念](基本概念)
 ####[文件I/O](文件I O)
