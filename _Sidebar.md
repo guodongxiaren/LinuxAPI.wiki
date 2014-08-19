@@ -4,12 +4,12 @@
 ####[基本概念](基本概念)
 ####[文件I/O](文件I O)
 - [x] 基于文件描述符
- * [open](open)
- * [read](read)
- * [write](write)
+* [open](open)
+* [read](read)
+* [write](write)
 - [x] 基于数据流
- * [fopen](fopen)
- * [fclose](fclose)
+* [fopen](fopen)
+* [fclose](fclose)
 
 ####[文件操作](文件操作)
 * [chown](chown)
