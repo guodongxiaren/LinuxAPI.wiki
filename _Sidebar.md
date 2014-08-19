@@ -1,7 +1,6 @@
 <div align="center">
 <img src=http://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/NewTux.svg/150px-NewTux.svg.png />
 </div>
-####[主页](Home)
 ####[基本概念](基本概念)
 ####[文件I/O](文件I O)
 * 基于文件描述符
