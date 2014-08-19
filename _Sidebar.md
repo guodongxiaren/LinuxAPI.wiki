@@ -3,15 +3,15 @@
 </div>
 ####[基本概念](基本概念)
 ####[文件I/O](文件I O)
-* 基于文件描述符
+- [x] 基于文件描述符
  * [open](open)
  * [read](read)
  * [write](write)
-* 基于数据流
+- [x] 基于数据流
  * [fopen](fopen)
  * [fclose](fclose)
 
-- [x] [文件操作](文件操作)
+####[文件操作](文件操作)
 * [chown](chown)
 * [rename](rename)
 
