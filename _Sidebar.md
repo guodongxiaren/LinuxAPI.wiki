@@ -11,7 +11,10 @@
  * [fopen](fopen)
  * [fclose](fclose)
 
-####[文件操作](文件操作)
+- [x] [文件操作](文件操作)
+* [chown](chown)
+* [rename](rename)
+
 ####[进程控制](进程控制)
 * [fork](fork)
 * [exec](exec)
