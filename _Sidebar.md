@@ -16,6 +16,7 @@
 ####[文件操作](文件操作)
 * [chown](chown)
 * [rename](rename)
+* [stat](stat)
 
 ####[进程控制](进程控制)
 * [fork](fork)
