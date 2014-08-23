@@ -4,6 +4,9 @@
 </a>
 </div>
 ####[基本概念](基本概念)
+- [x] 时间
+* [gettimeofday](gettimeofday)
+
 ####[文件I/O](文件I O)
 - [x] 基于文件描述符
 * [open](open)
