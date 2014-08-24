@@ -14,7 +14,7 @@
 * [write](write)
 - [x] 基于数据流
 * [fopen](fopen)<kbd>标准C</kbd>
-* [fclose](fclose)<kbd>标准C</kbd>
+* [fclose](fclose)`标准C`
 
 ####[文件操作](文件操作)
 * [chown](chown)
