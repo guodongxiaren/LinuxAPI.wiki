@@ -31,4 +31,6 @@
 * [mkfifo](mkfifo)
 
 ####[信号处理](信号处理)
+* [sigaction](sigaction)
+
 ####网络编程
