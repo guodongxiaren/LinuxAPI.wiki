@@ -19,8 +19,13 @@ int setitimer(int which, const struct itimerval *new_value,
 获取当前的计时器。
 ###setitimer
 设置新计时器new_value，如果原计时器不为空，则保存到old_value中。
-##结构体itimerval
+##结构体itimerval和timeval
 ```c
+struct itimerval {
+       struct timeval it_interval; /* 间隔，it_value为0以后会重置为it_interval */
+       struct timeval it_value;    /* 当前值 */
+};
+
 struct timeval {
        time_t      tv_sec;         /* 秒 */
        suseconds_t tv_usec;        /* 微秒 */
