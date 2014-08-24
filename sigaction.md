@@ -9,13 +9,12 @@
 int sigaction(int signum, const struct sigaction *act,
                  struct sigaction *oldact);
 ```
-###参数
-####signum
-指定要改变的信号
-####act
-一个函数指针，如果不为空，则指定收到该信号后的行为。
-####oldact
-如果oldact不为空，则将原行为保存在函数指针oldact中。
+|参数|描述|
+|----|---|
+|signum|指定要改变的信号
+|act|一个函数指针，如果不为空，则指定收到该信号后的行为
+|oldact|如果oldact不为空，则将原行为保存在函数指针oldact中
+********
 结构体sigaction
 --------------
 ###结构体原型
