@@ -12,9 +12,9 @@
 * [open](open)
 * [read](read)
 * [write](write)
-- [x] 基于数据流
-* [fopen](fopen)<kbd>标准C</kbd>
-* [fclose](fclose)`标准C`
+- [x] 基于数据流 <kbd>标准C</kbd>
+* [fopen](fopen)
+* [fclose](fclose)
 
 ####[文件操作](文件操作)
 * [chown](chown)
