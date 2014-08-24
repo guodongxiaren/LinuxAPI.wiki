@@ -14,6 +14,7 @@ int setitimer(int which, const struct itimerval *new_value,
 * ITIMER_PROF:减少进程的有效时间和系统时间(为进程调度用的时间)。产生 SIGPROF 信号。
 
 >后两者经常结合使用用来计算系统内核时间和用户时间
+
 ###getitimer
 获取当前的计时器。
 ###setitimer
