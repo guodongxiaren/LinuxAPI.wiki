@@ -1,6 +1,7 @@
 本节包括sigaction函数和结构体sigaction两个部分。  
 函数sigaction
 ------------
+<kbd>System Call</kbd>用于测试和改变一个信号的行为。
 ###函数原型
 ```c
 #include <signal.h>
@@ -8,7 +9,13 @@
 int sigaction(int signum, const struct sigaction *act,
                  struct sigaction *oldact);
 ```
-
+###参数
+####signum
+指定要改变的信号
+####act
+一个函数指针，如果不为空，则指定收到该信号后的行为。
+####oldact
+如果oldact不为空，则将原行为保存在函数指针oldact中。
 结构体sigaction
 --------------
 ###结构体原型
