@@ -16,6 +16,7 @@ int getgrgid_r(gid_t gid, struct group *grp,
 **getgruid**--->get group uid
 
 ##结构体group
+定义在头文件*grp.h*中
 ```c
 struct group {
        char   *gr_name;       /* 组名 */
