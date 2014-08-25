@@ -10,6 +10,8 @@
 
 ####[用户管理]()
 * [passwd](passwd)`结构体`
+* [getpwuid](getpwuid)
+* [getgrgid](getgrgid)
 
 ####[文件I/O](文件I O)
 - [x] 基于文件描述符
