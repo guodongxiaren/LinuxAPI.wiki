@@ -14,4 +14,3 @@ int getpwuid_r(uid_t uid, struct passwd *pwd,
 >缩写的含义  
 **getpwnam**--->get password name   
 **getpwuid**--->get password uid  
-**_r**--------->reverse
