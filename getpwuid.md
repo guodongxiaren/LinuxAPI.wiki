@@ -16,6 +16,7 @@ int getpwuid_r(uid_t uid, struct passwd *pwd,
 **getpwuid**--->get password uid  
 
 ##结构体passwd
+定义在头文件*pwd.h*中
 ```c
 struct passwd {
        char   *pw_name;       /* 用户名 */
