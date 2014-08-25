@@ -18,18 +18,18 @@ int lstat(const char *path, struct stat *buf);
 >结构体stat的内容
 ```c
 struct stat {
-    dev_t     st_dev;     /* ID of device containing file */
-    ino_t     st_ino;     /* inode number */
-    mode_t    st_mode;    /* protection */
-    nlink_t   st_nlink;   /* number of hard links */
-    uid_t     st_uid;     /* user ID of owner */
-    gid_t     st_gid;     /* group ID of owner */
+    dev_t     st_dev;     /* 设备号（主设备号，次设备号）*/
+    ino_t     st_ino;     /* inode的数量 */
+    mode_t    st_mode;    /* 文件的类型和存取的权限 */
+    nlink_t   st_nlink;   /* 硬链接的数量 */
+    uid_t     st_uid;     /* 所用者的uid */
+    gid_t     st_gid;     /* 所有者的组id */
     dev_t     st_rdev;    /* device ID (if special file) */
-    off_t     st_size;    /* total size, in bytes */
+    off_t     st_size;    /* 总大小,字节数 */
     blksize_t st_blksize; /* blocksize for filesystem I/O */
     blkcnt_t  st_blocks;  /* number of 512B blocks allocated */
-    time_t    st_atime;   /* time of last access */
-    time_t    st_mtime;   /* time of last modification */
-    time_t    st_ctime;   /* time of last status change */
+    time_t    st_atime;   /* 最后访问时间（access）*/
+    time_t    st_mtime;   /* 最后修改时间（modification） */
+    time_t    st_ctime;   /* 最后改动时间（change） */
 };
 ```
