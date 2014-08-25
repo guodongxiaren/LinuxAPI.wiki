@@ -15,3 +15,13 @@ int getgrgid_r(gid_t gid, struct group *grp,
 **getgrnam**--->get group name
 **getgruid**--->get group uid
 
+##结构体group
+```c
+struct group {
+       char   *gr_name;       /* 组名 */
+       char   *gr_passwd;     /* 组密码 */
+       gid_t   gr_gid;        /* 组ID */
+       char  **gr_mem;        /* 组成员 */
+};
+```
+
