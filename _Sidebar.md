@@ -8,6 +8,9 @@
 * [gettimeofday](gettimeofday)
 * [getitimer](getitimer)
 
+####[用户管理]()
+* [passwd](passwd)`结构体`
+
 ####[文件I/O](文件I O)
 - [x] 基于文件描述符
 * [open](open)
