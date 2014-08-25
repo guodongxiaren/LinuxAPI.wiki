@@ -29,7 +29,7 @@ struct stat {
     blksize_t st_blksize; /* blocksize for filesystem I/O */
     blkcnt_t  st_blocks;  /* number of 512B blocks allocated */
     time_t    st_atime;   /* 最后访问时间（access）*/
-    time_t    st_mtime;   /* 最后修改时间（modification） */
-    time_t    st_ctime;   /* 最后改动时间（change） */
+    time_t    st_mtime;   /* 最后修改时间（modification）文件内容的改动时间 */
+    time_t    st_ctime;   /* 最后改动时间（change）文件属性的改动时间 */
 };
 ```
