@@ -9,7 +9,6 @@
 * [getitimer](getitimer)
 
 ####[用户管理]()
-* [passwd](passwd)`结构体`
 * [getpwuid](getpwuid)
 * [getgrgid](getgrgid)
 
