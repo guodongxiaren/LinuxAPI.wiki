@@ -23,6 +23,7 @@
 
 ####[文件操作](文件操作)
 * [chown](chown)
+* [getcwd](getcwd)
 * [rename](rename)
 * [stat](stat)
 
