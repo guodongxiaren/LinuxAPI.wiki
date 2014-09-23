@@ -8,6 +8,7 @@
 * [gettimeofday](gettimeofday)
 * [getitimer](getitimer)
 
+####[内存管理](内存管理)<kbd>ANSI C</kbd>
 ####[用户管理]()
 * [getpwuid](getpwuid)
 * [getgrgid](getgrgid)
@@ -17,7 +18,7 @@
 * [open](open)
 * [read](read)
 * [write](write)
-- [x] 基于数据流 <kbd>标准C</kbd>
+- [x] 基于数据流 <kbd>ANSI C</kbd>
 * [fopen](fopen)
 * [fclose](fclose)
 
