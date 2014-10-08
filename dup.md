@@ -13,3 +13,5 @@ int dup2(int oldfd, int newfd);
 int dup3(int oldfd, int newfd, int flags);
 ```
 常用的是dup、dup2。
+
+    一个进程当前有哪些打开的文件描述符可以通过/proc/进程ID/fd目录查看
