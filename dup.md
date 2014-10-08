@@ -1,7 +1,7 @@
 复制文件描述符号
 ##函数原型
 ```c
- #include <unistd.h>
+#include <unistd.h>
 
 int dup(int oldfd);
 int dup2(int oldfd, int newfd);
