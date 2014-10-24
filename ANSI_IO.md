@@ -9,3 +9,7 @@ typedef struct
     char *buff;   //文件缓冲区首地址
 }FILE;
 ```
+##注意事项
+文件操作结束后，都应该：
+* 关闭打开的文件，fclose(fp);
+* 文件指针置空，fp=NULL；
