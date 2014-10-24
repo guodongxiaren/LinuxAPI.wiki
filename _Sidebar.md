@@ -19,7 +19,7 @@
 * [open](open)
 * [read](read)
 * [write](write)
-- [x] 基于数据流 <kbd>ANSI C</kbd>
+- [x] [基于数据流](ANSI_IO) <kbd>ANSI C</kbd>
 * [fopen](fopen)
 * [fclose](fclose)
 
