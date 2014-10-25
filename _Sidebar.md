@@ -24,6 +24,7 @@
 * [fclose](fclose)
 * [fputc/fgetc](fputc-fgetc)
 * [fputs/fgets](fputs-fgets)
+* [feof/ferror](feof-ferror)
 
 ####[文件操作](文件操作)
 * [chown](chown)
