@@ -25,7 +25,8 @@
 * [fputc/fgetc](fputc-fgetc)
 * [fputs/fgets](fputs-fgets)
 * [feof/ferror](feof-ferror)
-* [fseek](fseek)
+* [fseek/rewind](fseek-rewind)
+* [ftell](ftell)
 
 ####[文件操作](文件操作)
 * [chown](chown)
