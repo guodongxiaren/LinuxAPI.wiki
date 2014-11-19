@@ -39,10 +39,12 @@
 * [exec](exec)
 * [wait](wait)
 
-####[进程通信](进程通信)
+###[进程通信](进程通信)
+####管道
 * [pipe](pipe)
 * [mkfifo](mkfifo)
 
+####[消息队列](消息队列)
 ####[信号处理](信号处理)
 * [kill](kill)
 * [sigaction](sigaction)
