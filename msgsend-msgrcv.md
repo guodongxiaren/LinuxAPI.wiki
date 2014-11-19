@@ -17,8 +17,11 @@ ssize_t msgrcv(int msqid, void *msgp, size_t msgsz, long msgtyp,
 - [x] msgsnd
 * msqid：消息队列标识符(由[msgget](msget)生成)
 * msgp：指向用户自定义的缓冲区（[msgp](#msg)）
+* msgsz:
+* msgflg:
 - [x] msgrcv
-
+* msqid：消息队列标识符
+* msgp：指向用户自定义的缓冲区（[msgp](#msg)）
 
 
 
