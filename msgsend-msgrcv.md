@@ -12,7 +12,7 @@ int msgsnd(int msqid, const void *msgp, size_t msgsz, int msgflg);
 
 ssize_t msgrcv(int msqid, void *msgp, size_t msgsz, long msgtyp,
                       int msgflg);
-``
+```
 ###参数
 - [x] msgsnd
 * msqid：消息队列标识符(由[msgget](msget)生成)
