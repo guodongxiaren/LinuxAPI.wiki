@@ -45,6 +45,10 @@
 * [mkfifo](mkfifo)
 
 ####[消息队列](消息队列)
+* [ftok](ftok)
+* [msgget](msgget)
+* [msgsnd/msgrcv](msgsnd-msgrcv)
+
 ####[信号处理](信号处理)
 * [kill](kill)
 * [sigaction](sigaction)
