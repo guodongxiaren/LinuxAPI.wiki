@@ -59,6 +59,6 @@ ssize_t msgrcv(int msqid, void *msgp, size_t msgsz, long msgtyp,
 ```c
 struct msgbuf{
     long mtype;   //消息类型
-    char mtext[1];//
+    char mtext[1];//数组大小编程时自己指定
 };
 ```
