@@ -12,11 +12,12 @@ int msgctl(int msqid, int cmd, struct msqid_ds *buf);
 ###参数
 * msqid为消息队列标识符。
 * cmd为执行的控制命令(在ipc.h中定义)：
-  * [`#define IPC_RMID 0`](#IPC_INFO 3)
-  * [`#define IPC_SET 1`](#IPC_INFO 3)
-  * [`#define IPC_STAT 2`](#IPC_INFO 3)
-  * [`#define IPC_INFO 3`](#IPC_INFO 3)
+  * [`#define IPC_RMID 0`](#IPC_RMID)
+  * [`#define IPC_SET 1`](#IPC_SET)
+  * [`#define IPC_STAT 2`](#IPC_STAT)
+  * [`#define IPC_INFO 3`](#IPC_INFO)
 * buf
+
 
 -------------------
 ###IPC_RMID
