@@ -44,14 +44,16 @@
 * [pipe](pipe)
 * [mkfifo](mkfifo)
 
+####[信号处理](信号处理)
+* [kill](kill)
+* [sigaction](sigaction)
+
 ####[消息队列](消息队列)
 * [ftok](ftok)
 * [msgget](msgget)
 * [msgsnd/msgrcv](msgsnd msgrcv)
 
-####[信号处理](信号处理)
-* [kill](kill)
-* [sigaction](sigaction)
+####[信号量](信号量)
 
 ####[网络编程](网络编程)
 * [inet_aton](inet_aton)
