@@ -18,7 +18,7 @@ int msgctl(int msqid, int cmd, struct msqid_ds *buf);
   * [`#define IPC_INFO 3`](#ipc_info)
 * buf
 
-
+cmd字段除了公共的四个操作以外，还有自己独立的操作。
 -------------------
 ###IPC_RMID
 删除消息队列。从系统中删除给消息队列以及仍在该队列上的所有数据，这种删除立即生效。  
