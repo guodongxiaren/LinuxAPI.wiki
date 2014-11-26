@@ -52,6 +52,7 @@
 * [ftok](ftok)
 * [msgget](msgget)
 * [msgsnd/msgrcv](msgsnd msgrcv)
+* [msgctl](msgctl)
 
 ####[信号量](信号量)
 * [semget](semget)
