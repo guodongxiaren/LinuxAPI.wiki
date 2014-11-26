@@ -54,6 +54,7 @@
 * [msgsnd/msgrcv](msgsnd msgrcv)
 
 ####[信号量](信号量)
+* [semget](semget)
 
 ####[网络编程](网络编程)
 * [inet_aton](inet_aton)
