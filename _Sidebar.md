@@ -43,11 +43,11 @@
 ####管道
 * [pipe](pipe)
 * [mkfifo](mkfifo)
-- [x] [--------XSI IPC--------](XSI-IPC)
 
 ####[信号处理](信号处理)
 * [kill](kill)
 * [sigaction](sigaction)
+- [x] [--------XSI IPC--------](XSI-IPC)
 
 ####[消息队列](消息队列)
 * [ftok](ftok)
