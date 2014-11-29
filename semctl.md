@@ -15,12 +15,12 @@ int semctl(int semid, int semnum, int cmd, ...);
   * 如果标识整个信号量集合，则设置为0【与上面冲突？】
 * cmd为要执行的操作：
   * 共有的IPC四个操作
-  * GETVAL //返回的是semnum的值
-  * GETALL //设置semnum为0，那么获取信号集合的地址传递给第四个参数。返回值为0，-1
-  * GETNCNT //设置semnum为0，返回值为等待信号量值的递增进程数，否则返回-1
-  * GETZCNT //设置semnum为0，返回值是等待信号量值的递减进程数，否则返回-1
-  * SETVAL //将第四个参数指定的值设置给编号为semnum的信号量。返回值为0，1
-  * SETALL //设置semnum为0，将第四个参数传递个所有信号量。返回值0，1
+  * `GETVAL` //返回的是semnum的值
+  * `GETALL` //设置semnum为0，那么获取信号集合的地址传递给第四个参数。返回值为0，-1
+  * `GETNCNT` //设置semnum为0，返回值为等待信号量值的递增进程数，否则返回-1
+  * `GETZCNT` //设置semnum为0，返回值是等待信号量值的递减进程数，否则返回-1
+  * `SETVAL` //将第四个参数指定的值设置给编号为semnum的信号量。返回值为0，1
+  * `SETALL` //设置semnum为0，将第四个参数传递个所有信号量。返回值0，1
 * [第四个参数]，根据cmd的不同而不同。其类型为[semun](#semun)的联合：
   * 如果cmd为SETVAL，那么该参数为val
   * 如果cmd为IPC_STAT&IPC_SET，那么该参数为struct semid_ds结构体变量
