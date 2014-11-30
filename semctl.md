@@ -21,6 +21,8 @@ int semctl(int semid, int semnum, int cmd, ...);
   * `GETZCNT` //设置semnum为0，返回值是等待信号量值的递减进程数，否则返回-1
   * `SETVAL` //将第四个参数指定的值设置给编号为semnum的信号量。返回值为0，1
   * `SETALL` //设置semnum为0，将第四个参数传递个所有信号量。返回值0，1
+>GET的四个操作中，只有GETVAL成功时返回0，其余的都是返相应取的值。SET两个操作都返回的是值
+
 * [第四个参数]，根据cmd的不同而不同。其类型为[semun](#semun)的联合：
   * 如果cmd为SETVAL，那么该参数为val
   * 如果cmd为IPC_STAT&IPC_SET，那么该参数为struct semid_ds结构体变量
