@@ -57,6 +57,7 @@
 - [x] [信号量](信号量)
   * [semget](semget)
   * [semctl](semctl)
+  * [semop](semop)
 - [x] [共享内存](共享内存)
   * [shmget](shmget)
   * [shmctl](shmctl)
