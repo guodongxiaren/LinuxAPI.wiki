@@ -19,7 +19,7 @@ shmat中：如果为0（NULL），则由系统选择映射的地址，推荐设�
 ###shmflg
 指定共享内存的访问权限和映射条件:
 * SHM_RDONLY //只读
-* SHM_RND //取整，取向下一个[SHMLBA]（#SHMLBA）边界
+* SHM_RND //取整，取向下一个[SHMLBA](#SHMLBA)边界
 * SHM_REMAP //take-over region on attach
 * SHM_EXEC //执行权限
 
