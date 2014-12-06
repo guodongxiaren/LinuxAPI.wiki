@@ -23,6 +23,7 @@ shmat中：如果为0（NULL），则由系统选择映射的地址，推荐设�
 * SHM_REMAP //take-over region on attach
 * SHM_EXEC //执行权限
 
+如果设置为0的话，则是**读写**权限。
 ##返回值
 * shmat
   * 成功，则返回共享内存的地址
