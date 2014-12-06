@@ -61,6 +61,7 @@
 - [x] [共享内存](共享内存)
   * [shmget](shmget)
   * [shmctl](shmctl)
+  * [shmat/shmdt](shmat-shmdt)
 
 ####[网络编程](网络编程)
 * [inet_aton](inet_aton)
