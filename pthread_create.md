@@ -1,6 +1,6 @@
 在调用这个函数的进程中创建一个新的线程
 ##函数原型
-```
+```c
 #include <pthread.h>
 
 int pthread_create(pthread_t *thread, const pthread_attr_t *attr,
