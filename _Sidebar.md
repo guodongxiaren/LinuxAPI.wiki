@@ -65,6 +65,8 @@
 
 ####[多线程](线程)
 * [pthread_create](pthread_create)
+* [pthread_exit](pthread_exit)
+* [pthread_join](pthread_join)
 
 ####[网络编程](网络编程)
 * [inet_aton](inet_aton)
