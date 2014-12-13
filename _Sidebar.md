@@ -64,5 +64,7 @@
   * [shmat/shmdt](shmat-shmdt)
 
 ####[多线程](线程)
+* [pthread_create](pthread_create)
+
 ####[网络编程](网络编程)
 * [inet_aton](inet_aton)
