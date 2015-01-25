@@ -28,7 +28,7 @@ Unix域套接字，用于同一主机上的两个进程间的通信，在同一�
 通常设置为0。自动采用合理协议
 ###domain和type合法组合
 ||AF_INET|AF_INET6|AF_UNIX
-|:---:|:---:|:---:|:---:
+|---|:---:|:---:|:---:
 |**SOCK_STREAM**|TCP|TCP|yes
 |**SOCK_DRAG**|UDP|UDP|yes
 |**SOCK_RAW**|IPv4|IPv6|
