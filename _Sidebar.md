@@ -8,7 +8,6 @@
 * [gettimeofday](gettimeofday)
 * [getitimer](getitimer)
 
-####[string.h](string.h)<kbd>ANSI C</kbd>
 ####[内存管理](内存管理)<kbd>ANSI C</kbd>
 ####[用户管理]()
 * [getpwuid](getpwuid)
