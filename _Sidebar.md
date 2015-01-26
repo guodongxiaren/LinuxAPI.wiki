@@ -71,3 +71,5 @@
 * [字节序转换函数](字节序转换函数)
 * [地址转换函数](地址转换函数)
 * [socket](socket)
+* [socketpair](socketpair)
+* [shutdown](shutdown)
