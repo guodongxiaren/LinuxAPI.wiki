@@ -1,7 +1,7 @@
 创建一对套接字
 ##函数原型
 ```c
-#include <sys/types.h>          /* 基本不用，一些特殊的type需要包含此头文件 */
+#include <sys/types.h>     /* 基本不用，一些特殊的type需要包含此头文件 */
 #include <sys/socket.h>
 
 int socketpair(int domain, int type, int protocol, int filedes[2]);
