@@ -18,11 +18,11 @@ struct hostent *gethostbyaddr(const void *addr,
 用于报错一台主机的完整地址信息
 ```c
 struct hostent {
-char  *h_name;            /* 主机的正式名字 */
-char **h_aliases;         /* 主机的可选别名，它是一个以空结尾的字符串向量 */
-int    h_addrtype;        /* 主机地址类型 */
-int    h_length;          /* 每一个地址的长度，以字节为单位 */
-char **h_addr_list;       /* 指向主机网络地址数组的指针 */
+char  *h_name;        /* 主机的正式名字 */
+char **h_aliases;     /* 主机的可选别名，它是一个以空结尾的字符串向量 */
+int    h_addrtype;    /* 主机地址类型 */
+int    h_length;      /* 每一个地址的长度，以字节为单位 */
+char **h_addr_list;   /* 指向主机网络地址数组的指针 */
 }
 ```
 ###部分字段解释
