@@ -73,3 +73,4 @@
 * [socket](socket)
 * [socketpair](socketpair)
 * [shutdown](shutdown)
+* [bind](bind)
