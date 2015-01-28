@@ -30,11 +30,10 @@ int connect(int sockfd, const struct sockaddr *addr,
 |EINTR|建立连接的企图被捕获的信号所中断
 
 
-
-《Unix/Linux程序设计教程》（赵克佳、沈志宇编）P380  
 >　　正常情况下，当连接不能立即建立时，connect()等待知道服务程序回答了连接请求，或等待时间超过了某个时间限制之后才返回。
-如果是超时返回，connect()将失败并且流产（abort）连接请求。如果connert()在阻塞期间由于收到信号而被中断，它将失败并置errno为EINTER，但是连接请求不会流产，而是异步地被建立。  
+如果是超时返回，**connect()**将失败并且流产（abort）连接请求。如果**connert()**在阻塞期间由于收到信号而被中断，它将失败并置**errno**为**EINTER**，但是连接请求不会流产，而是异步地被建立。  
 　　可以对套接字socket设置非阻塞方式，从而使connect()不等待回答就直接返回。对套接字设置非阻塞方式的方法同文件描述字一样使用fcntl()。  
-　　如果对套接字socket设置了非阻塞标志`O_NONBLOCK`，当连接不能立即建立时，connect()将失败并置errno为EINPROGRESS，但是连接请求不会被流产而是被异步地建立。在连接建立之前，后继对同一套接字调用connect()将导致EALREADY而失败。  
-　　对于异步建立的连接，可用select()和poll()来指出套接字就绪。  
-　　客户进程调用connect()之前不必调用bind()，内核在必要时会为该套接字选择适当的地址。
+　　如果对套接字socket设置了非阻塞标志`O_NONBLOCK`，当连接不能立即建立时，connect()将失败并置errno为**EINPROGRESS**，但是连接请求不会被流产而是被异步地建立。在连接建立之前，后继对同一套接字调用connect()将导致EALREADY而失败。  
+　　对于异步建立的连接，可用**select()**和**poll()**来指出套接字就绪。  
+　　客户进程调用**connect()**之前不必调用**bind()**，内核在必要时会为该套接字选择适当的地址。
+>>引用自《Unix/Linux程序设计教程》（赵克佳、沈志宇编）P380  
