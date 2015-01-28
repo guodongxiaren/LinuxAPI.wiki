@@ -70,6 +70,7 @@
 * [socketpair](socketpair)
 * [shutdown](shutdown)
 * [bind](bind)
+* [connect](connect)
 
 ####[多线程](线程)
 * [pthread_create](pthread_create)
