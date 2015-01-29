@@ -10,9 +10,6 @@
 
 ####[内存管理](内存管理)<kbd>ANSI C</kbd>
 ####[系统管理](系统管理)
-* [getpwuid](getpwuid)
-* [getgrgid](getgrgid)
-
 ####[文件I/O](文件I O)
 - [x] 基于文件描述符
 * [open](open)
