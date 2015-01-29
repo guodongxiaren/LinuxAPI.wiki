@@ -46,18 +46,8 @@
 
 ####[XSI IPC](XSI-IPC)
 - [x] [消息队列](消息队列)
-  * [ftok](ftok)
-  * [msgget](msgget)
-  * [msgsnd/msgrcv](msgsnd msgrcv)
-  * [msgctl](msgctl)
 - [x] [信号量](信号量)
-  * [semget](semget)
-  * [semctl](semctl)
-  * [semop](semop)
 - [x] [共享内存](共享内存)
-  * [shmget](shmget)
-  * [shmctl](shmctl)
-  * [shmat/shmdt](shmat-shmdt)
 
 ####[网络编程](网络编程)
 * [字节序转换函数](字节序转换函数)
