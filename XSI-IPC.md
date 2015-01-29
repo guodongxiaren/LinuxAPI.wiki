@@ -25,7 +25,7 @@ struct ipc_perm {
 >结构限制  
 每种结构都有内置的限制。Linux可以用`ipcs -l`命令查看
 
-##主要函数
+##函数
 ###公共函数
   * [ftok](ftok)
 
