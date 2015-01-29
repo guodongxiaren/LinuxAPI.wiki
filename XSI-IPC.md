@@ -26,12 +26,12 @@ struct ipc_perm {
 每种结构都有内置的限制。Linux可以用`ipcs -l`命令查看
 
 ##主要函数
-###函数概览
+###公共函数
   * [ftok](ftok)
 
 ###函数对比
 ||创建函数|控制函数|其他函数
-|-----|-------|-------
+|-----|-------|-------|-------
 |消息队列|[[msgget|msgget]]|[[msgctl|msgctl]]|[msgsnd/msgrcv](msgsnd-msgrcv)
 |信号量|[[semget|semget]]|[[semctl|semctl]]|[semop](semop)
 |共享内存|[[shmget|shmget]]|[[shmctl|shmctl]]|[shmat/shmdt](shmat-shmdt)
