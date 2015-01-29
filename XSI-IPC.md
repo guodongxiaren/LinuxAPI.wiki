@@ -26,11 +26,27 @@ struct ipc_perm {
 每种结构都有内置的限制。Linux可以用`ipcs -l`命令查看
 
 ##主要函数
-|创建函数|控制函数
-|-------|-------
-|[[msgget|msgget]]|[[msgctl|msgctl]]
-|[[semget|semget]]|[[semctl|semctl]]
-|[[shmget|shmget]]|[[shmctl|shmctl]]
+###函数概览
+- [x] [消息队列](消息队列)
+  * [ftok](ftok)
+  * [msgget](msgget)
+  * [msgsnd/msgrcv](msgsnd msgrcv)
+  * [msgctl](msgctl)
+- [x] [信号量](信号量)
+  * [semget](semget)
+  * [semctl](semctl)
+  * [semop](semop)
+- [x] [共享内存](共享内存)
+  * [shmget](shmget)
+  * [shmctl](shmctl)
+  * [shmat/shmdt](shmat-shmdt)
+
+###函数对比
+||创建函数|控制函数
+|-----|-------|-------
+|消息队列|[[msgget|msgget]]|[[msgctl|msgctl]]
+|信号量|[[semget|semget]]|[[semctl|semctl]]
+|共享内存|[[shmget|shmget]]|[[shmctl|shmctl]]
 
 ###操作
 三个函数中都会使用一个**操作**参数。有四个操作是公共操作，定义在ipc.h中。  
