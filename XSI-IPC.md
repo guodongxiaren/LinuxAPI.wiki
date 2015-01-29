@@ -1,10 +1,9 @@
-##XSI IPC
+因为最早出自System V系统中，故又称System V IPC。  
 分为：
 * 消息队列
 * 信号量
 * 共享内存
 
-因为最早出自System V系统中，故又称System V IPC。  
 这个三种通信方式共用了许多概念。都用到一个头文件**ipc.h**。  
 >ipc.h位于/usr/include/linux/ipc.h
 
