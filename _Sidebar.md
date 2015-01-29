@@ -71,6 +71,8 @@
 * [shutdown](shutdown)
 * [bind](bind)
 * [connect](connect)
+* [listen](listen)
+* [accept](accept)
 
 ####[多线程](线程)
 * [pthread_create](pthread_create)
