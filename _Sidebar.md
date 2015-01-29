@@ -9,7 +9,7 @@
 * [getitimer](getitimer)
 
 ####[内存管理](内存管理)<kbd>ANSI C</kbd>
-####[用户管理]()
+####[系统管理](系统管理)
 * [getpwuid](getpwuid)
 * [getgrgid](getgrgid)
 
