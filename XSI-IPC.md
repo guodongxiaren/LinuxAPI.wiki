@@ -25,15 +25,12 @@ struct ipc_perm {
 >结构限制  
 每种结构都有内置的限制。Linux可以用`ipcs -l`命令查看
 
-##创建函数
-* msgget
-* semget
-* shmget
-
-##控制函数
-* msgctl
-* semctl
-* shmctl
+##主要函数
+|创建函数|控制函数
+|-------|-------
+|[[msgget|msgget]]|[[msgctl|msgctl]]
+|[[semget|semget]]|[[semctl|semctl]]
+|[[shmget|shmget]]|[[shmctl|shmctl]]
 
 ###操作
 三个函数中都会使用一个**操作**参数。有四个操作是公共操作，定义在ipc.h中。  
