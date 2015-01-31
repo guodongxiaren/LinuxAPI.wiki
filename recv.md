@@ -16,5 +16,5 @@ ssize_t recv(int sockfd, void *buf, size_t len, int flags);
 
 flags参数由以上标志按**逻辑或**操作形成。
 ##相关函数
-|[[recv|recv]]|[[write|write]]|[[read|read]]
+|[[send|send]]|[[write|write]]|[[read|read]]
 |---------|-------|---------
