@@ -15,3 +15,6 @@ ssize_t recv(int sockfd, void *buf, size_t len, int flags);
 |MSG_WAITALL|函数阻塞直至接收到所请求的全部数据
 
 flags参数由以上标志按**逻辑或**操作形成。
+##相关函数
+|[[recv|recv]]|[[write|write]]|[[read|read]]
+|---------|-------|---------
