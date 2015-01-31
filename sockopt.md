@@ -7,6 +7,11 @@ int getsockopt(int sockfd, int level, int optname,
 int setsockopt(int sockfd, int level, int optname,
                       const void *optval, socklen_t optlen);
 ```
+##描述
+###getsockopt
+获得套接字sockfd在层次level上的选项optname的值。此选项之值存放子optval所指的缓冲区中。
+###setsockopt
+设置套接字sockfd在层次level上的选项optname的值。选项值传递optval所指缓冲区中，optlen给出缓冲区的大小。
 ##SOL_SOCKET层套接字选项
 |optname|描述|数据类型
 |-----|---------|-----------
@@ -21,3 +26,4 @@ int setsockopt(int sockfd, int level, int optname,
 |SO_RCVTIMEO|接收超时|timeval
 |SO_SNDTIMEO|发送超时|timeval
 |SO_TYPE|套接字类型|int
+以上选项除了SO_TYPE仅适用于getsockopt函数外，其余选项两个函数都适用。
