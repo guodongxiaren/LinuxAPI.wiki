@@ -44,9 +44,12 @@
 * [[sigaction|sigaction]]
 
 ####[[XSI IPC|XSI-IPC]]
-- [x] [[消息队列|消息队列]]
-- [x] [[信号量|信号量]]
-- [x] [[共享内存|共享内存]]
+|[[消息队列|消息队列]]|[[信号量|信号量]]|[[共享内存|共享内存]]
+|-----|-------|-------|
+|[[msgget|msgget]]|[[semget|semget]]|[[shmget|shmget]]
+|[[msgctl|msgctl]]|[[semctl|semctl]]|[[shmctl|shmctl]]
+|[[msgsnd/msgrcv|msgsnd-msgrcv]]|[[semop|semop]]|[[shmat/shmdt|shmat-shmdt]]
+ 
 
 ####[[网络编程|网络编程]]
 |[[套接字结构|套接字结构]]|[[套接字函数|套接字函数]]
