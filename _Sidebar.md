@@ -3,8 +3,7 @@
 <img src=http://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/NewTux.svg/150px-NewTux.svg.png />
 </a>
 </div>
-####[基本概念](基本概念)
-- [x] 时间
+####[[时间与定时|时间]]
 * [gettimeofday](gettimeofday)
 * [getitimer](getitimer)
 
@@ -54,16 +53,11 @@
 * [地址转换函数](地址转换函数)
 * [主机](主机)
 * [服务](服务)
-* [套接字](套接字)
+* 套接字
+  * [[套接字结构|套接字结构]]
+  * [套接字函数](套接字函数)
 * [带外数据](带外数据)
   * [[sockatmark|sockatmark]]
-* [socket](socket)
-* [socketpair](socketpair)
-* [shutdown](shutdown)
-* [bind](bind)
-* [connect](connect)
-* [listen](listen)
-* [accept](accept)
 
 ####[多线程](线程)
 * [pthread_create](pthread_create)
