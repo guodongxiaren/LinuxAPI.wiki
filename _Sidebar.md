@@ -48,8 +48,8 @@
 |-----|-------|-------|
 |[[msgget|msgget]]|[[semget|semget]]|[[shmget|shmget]]
 |[[msgctl|msgctl]]|[[semctl|semctl]]|[[shmctl|shmctl]]
-|[[msgsnd/msgrcv|msgsnd-msgrcv]]|[[semop|semop]]|[[shmat/shmdt|shmat-shmdt]]
- 
+|[[msgsnd|msgsnd-msgrcv]]|[[semop|semop]]|[[shmat|shmat-shmdt]]
+|[[msgrcv|msgsnd-msgrcv]]||[[shmdt|shmat-shmdt]]
 
 ####[[网络编程|网络编程]]
 |[[套接字结构|套接字结构]]|[[套接字函数|套接字函数]]
