@@ -3,7 +3,7 @@
 #include <sys/socket.h>
 
 ssize_t recvfrom(int sockfd, void *buf, size_t len, int flags,
-                        struct sockaddr *src_addr, socklen_t *addrlen);
+                 struct sockaddr *src_addr, socklen_t *addrlen);
 ```
 ##描述
 recvfrom()的前面四个参数同[[recv()|recv]]，对于简单的数据报C/S例子，flags字段总为0。   
