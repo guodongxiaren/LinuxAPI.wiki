@@ -40,6 +40,7 @@
 |------|--------
 
 ####[[信号处理|信号处理]]
+* [[psignal|psignal]]
 * [[kill|kill]]
 * [[sigaction|sigaction]]
 
