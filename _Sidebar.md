@@ -42,6 +42,7 @@
 ####[[信号处理|信号处理]]
 * [[psignal|psignal]]
 * [[kill|kill]]
+* [[raise|raise]]
 * [[sigaction|sigaction]]
 
 ####[[XSI IPC|XSI-IPC]]
