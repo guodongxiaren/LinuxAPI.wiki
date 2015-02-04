@@ -9,3 +9,6 @@ void psignal(int sig, const char *msg);
 ##参数
 sig为信号对应的数。  
 msg如果不为NULL，那么将msg作为输出消息的前缀。在msg和消息描述之间默认会有一个冒号和一个空格。
+
+##相关函数
+[[psiginfo|psiginfo]]
