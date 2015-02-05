@@ -44,6 +44,7 @@
 * [[psignal|psignal]]
 * [[kill|kill]]
 * [[raise|raise]]
+* [[signal|signal]]
 * [[sigaction|sigaction]]
 
 ####[[XSI IPC|XSI-IPC]]
