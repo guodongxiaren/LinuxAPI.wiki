@@ -30,6 +30,8 @@ gcc test.c -D_XOPEN_SOURCE
 - SIG_IGN
 - 信号句柄指针
 
-**可以保存这个值，并且在以后用它作为函数第二个参数再次调用signal()，从而恢复信号原来的动作**  
+**可以保存这个值，并且在以后用它作为函数第二个参数再次调用signal()，从而恢复信号原来的动作**   
+
+如果出错，返回**SIG_ERR**并设置**errno**。唯一地错误码（errno）是**EINVAL**
 ##相关函数
 [[sigaction|sigaction]]
