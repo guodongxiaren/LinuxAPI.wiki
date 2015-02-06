@@ -24,7 +24,6 @@ struct sigaction {
     void     (*sa_sigaction)(int, siginfo_t *, void *);
     sigset_t   sa_mask;
     int        sa_flags;
-    void     (*sa_restorer)(void);/*已废弃*/
 };
 ```
 ####sa_handler
@@ -44,5 +43,8 @@ struct sigaction {
  * SA_RESETHAND：信号处理之后重新设置为默认的处理方式。  
  * SA_SIGINFO：使用 sa_sigaction 成员而不是 sa_handler 作为信号处理函数。  
 
-~~**sa_restorer**~~已废弃，不再使用。
 >该段文字整理自[博客园](http://www.cnblogs.com/wblyuyang/archive/2012/11/13/2768923.html)  
+
+##相关函数
+- [[signal|signal]]
+- [[sigemptyset|sigemptyset]]
