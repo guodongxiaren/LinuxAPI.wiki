@@ -46,6 +46,7 @@
 * [[raise|raise]]
 * [[signal|signal]]
 * [[sigaction|sigaction]]
+* [[信号阻塞|信号阻塞]]
 
 ####[[XSI IPC|XSI-IPC]]
 |[[消息队列|消息队列]]|[[信号量|信号量]]|[[共享内存|共享内存]]
