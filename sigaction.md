@@ -37,6 +37,7 @@ struct sigaction {
 ####sa_flags
 成员用于指定信号处理的行为，它可以是以下值的“按位或”组合。
  * SA_RESTART：使被信号打断的系统调用自动重新发起。  
+ * SA_ONSTACK：系统将在调用[[sigalstack|sigalstack]]替代信号栈上运行信号句柄；否则使用用户栈来交付信号。 
  * SA_NOCLDSTOP：使父进程在它的子进程暂停或继续运行时不会收到 SIGCHLD 信号。  
  * SA_NOCLDWAIT：使父进程在它的子进程退出时不会收到 SIGCHLD 信号，这时子进程如果退出也不会成为僵尸进程。  
  * SA_NODEFER：使对信号的屏蔽无效，即在信号处理函数执行期间仍能发出这个信号。  
