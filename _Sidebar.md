@@ -16,13 +16,13 @@
 * [[write|write]]
 * [[dup|dup]]
 - [x] [[基于数据流|ANSI_IO]] <kbd>ANSI C</kbd>
-* [[fopen|fopen]]
-* [[fclose|fclose]]
-* [[fputc/fgetc|fputc-fgetc]]
-* [[fputs/fgets|fputs-fgets]]
-* [[feof/ferror|feof-ferror]]
-* [[fseek/rewind|fseek-rewind]]
-* [[ftell|ftell]]
+[[fopen|fopen]]|[[fclose|fclose]]
+|----------|----------|
+[[fputc/fgetc|fputc-fgetc]]
+|[[fputs/fgets|fputs-fgets]]
+|[[feof/ferror|feof-ferror]]
+|[[fseek/rewind|fseek-rewind]]
+|[[ftell|ftell]]
 
 ####[[文件操作|文件操作]]
 * [[chown|chown]]
