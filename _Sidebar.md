@@ -16,6 +16,7 @@
 * [[write|write]]
 * [[dup|dup]]
 - [x] [[基于数据流|ANSI_IO]] <kbd>ANSI C</kbd>
+
 |[[fopen|fopen]]|[[fclose|fclose]]
 |----------|----------|
 |[[fputc|fputc-fgetc#fputc]]|[[fgetc|fputc-fgetc#fgetc]]
