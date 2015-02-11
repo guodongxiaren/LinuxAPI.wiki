@@ -19,6 +19,7 @@
 
 |[[fopen|fopen]]|[[fclose|fclose]]
 |----------|----------|
+|[[fwrite|fwrite-fread#fwrite]]|[[fread|fwrite-fread#fread]]
 |[[fputc|fputc-fgetc#fputc]]|[[fgetc|fputc-fgetc#fgetc]]
 |[[fputs|fputs-fgets#fputs]]|[[fgets|fputs-fgets#fgets]]
 |[[feof|feof-ferror#feof]]|[[ferror|feof-ferror#ferror]]
