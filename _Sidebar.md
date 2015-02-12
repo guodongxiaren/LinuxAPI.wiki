@@ -6,6 +6,7 @@
 ####[[时间与定时|时间]]
 * [[gettimeofday|gettimeofday]]
 * [[getitimer|getitimer]]
+* [[ctime|ctime]]
 
 ####[[内存管理|内存管理]]<kbd>ANSI C</kbd>
 ####[[系统管理|系统管理]]
