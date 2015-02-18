@@ -29,7 +29,7 @@ struct ipc_perm {
   * [ftok](ftok)
 
 ###其他函数
-||创建函数|控制函数|独立函数
+|分类|创建函数|控制函数|独立函数
 |-----|-------|-------|-------
 |消息队列|[[msgget|msgget]]|[[msgctl|msgctl]]|[msgsnd/msgrcv](msgsnd-msgrcv)
 |信号量|[[semget|semget]]|[[semctl|semctl]]|[semop](semop)
