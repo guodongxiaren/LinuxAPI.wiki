@@ -30,7 +30,7 @@ struct ipc_perm {
 
 ###其他函数
 |分类|创建函数|控制函数|独立函数
-|-----|-------|-------|-------
+|-----|:---:|:-----:|:-----:
 |消息队列|[[msgget|msgget]]|[[msgctl|msgctl]]|[msgsnd/msgrcv](msgsnd-msgrcv)
 |信号量|[[semget|semget]]|[[semctl|semctl]]|[semop](semop)
 |共享内存|[[shmget|shmget]]|[[shmctl|shmctl]]|[shmat/shmdt](shmat-shmdt)
