@@ -8,7 +8,8 @@ int pthread_create(pthread_t *thread, const pthread_attr_t *attr,
 ```
 ##参数
 ###thread
-函数结束时，返回线程ID并存储到thread中。
+属于**结果参数**。函数结束时，返回线程ID并存储到thread中。  
+`pthread_t`被定义成`unsigned long int`类型。
 ###attr
 设置线程的属性，主要是栈相关的属性。
 ###start_routine
