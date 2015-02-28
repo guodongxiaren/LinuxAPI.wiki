@@ -73,6 +73,8 @@
   * [[sockatmark|sockatmark]]
 
 ####[[多线程|线程]]
+- [x] 基本编程
 * [[pthread_create|pthread_create]]
 * [[pthread_exit|pthread_exit]]
 * [[pthread_join|pthread_join]]
+- [x] [[线程同步|线程同步]]
