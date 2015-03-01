@@ -4,6 +4,8 @@
 </a>
 </div>
 ####[[时间与定时|时间]]
+* [[time|time]]
+* [[difftime|difftime]]
 * [[gettimeofday|gettimeofday]]
 * [[getitimer|getitimer]]
 * [[ctime|ctime]]
