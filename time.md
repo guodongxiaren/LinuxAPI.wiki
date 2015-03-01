@@ -1,4 +1,4 @@
-##函数原型<kbd>非ANSI C</kbd>
+##函数原型<kbd>ANSI C</kbd>
 ```c
 #include <time.h>
 
