@@ -17,3 +17,6 @@ struct timeval
 当前时间会返回给这个结构体指针tv。
 ###结构体timezone
 可以设为NULL。
+###返回值
+-  0：成功
+- -1：失败
