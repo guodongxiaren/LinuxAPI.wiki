@@ -18,5 +18,5 @@ struct timeval
 ###结构体timezone
 可以设为NULL。
 ###返回值
--  0：成功
+- 0 ：成功
 - -1：失败
