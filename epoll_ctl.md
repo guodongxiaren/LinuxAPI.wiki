@@ -5,6 +5,8 @@
 int epoll_ctl(int epfd, int op, int fd, struct epoll_event *event);
 ```
 ##参数
+###epfd
+是[[epoll_create|epoll_create]]的返回值。
 ###op
 表示动作，它由三个宏来表示
 - EPOLL_CTL_ADD：注册新的fd到epfd中；
