@@ -61,7 +61,7 @@
 
 ####[[XSI IPC|XSI-IPC]]
 |[[消息队列|消息队列]]|[[信号量|信号量]]|[[共享内存|共享内存]]
-|-----|-------|-------|
+|:-----|:-------|:-------|
 |[[msgget|msgget]]|[[semget|semget]]|[[shmget|shmget]]
 |[[msgctl|msgctl]]|[[semctl|semctl]]|[[shmctl|shmctl]]
 |[[msgsnd|msgsnd-msgrcv]]|[[semop|semop]]|[[shmat|shmat-shmdt]]
@@ -83,3 +83,5 @@
 * [[pthread_exit|pthread_exit]]
 * [[pthread_join|pthread_join]]
 - [x] [[线程同步|线程同步]]
+
+####[[epoll|epoll]]
