@@ -37,6 +37,8 @@
 * [[getcwd|getcwd]]
 * [[rename|rename]]
 * [[stat|stat]]
+* [[dirname|dirname]]
+* [[basename|basename]]
 
 ####[[进程控制|进程控制]]
 * [[fork|fork]]
