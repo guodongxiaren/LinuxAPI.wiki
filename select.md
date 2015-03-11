@@ -19,3 +19,15 @@ int select(int nfds, fd_set *readfds, fd_set *writefds,
 - 失败时返回-1，并设置errno。
 
 如果在select()等待期间，程序接收到信号，则select()立即返回-1，并设置errno为**EINTR**。
+
+----
+###fd_set
+一个结构体名（被typedef命名，所以使用时不加struct）。实际上里面只包含一个整型（long int）数组。  
+该数组的每一位标记一个文件描述符。可以通过以下**函数宏**来访问fd_set结构体中的位。
+
+| 返回值|函数|描述
+|-----|----|----- 
+void|FD_ZERO(fd_set *set)|清除set所有的位
+void|FD_CLR(int fd, fd_set *set)|清除set的为fd
+void|FD_SET(int fd, fd_set *set)|设置set的位fd
+int |FD_ISSET(int fd, fd_set *set)|测试set的位fd是否被设置
