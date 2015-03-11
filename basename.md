@@ -1,4 +1,4 @@
-basename和dirname()是一对。
+**basename()和dirname()是一对。**
 ##函数原型
 ```c
 #include <libgen.h>
