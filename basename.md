@@ -16,3 +16,5 @@ path      | dirname|   basename
        /         | /      |   /
        .         | .     |    .
        ..        | .    |     ..
+
+也可以用于**url**。
