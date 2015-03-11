@@ -84,7 +84,10 @@
 * [[pthread_join|pthread_join]]
 - [x] [[线程同步|线程同步]]
 
-####[[epoll|epoll]]
+####[[I/O复用|I/O复用]]
+- [[select|select]]
+- [[poll|poll]]
+- [x] [[epoll|epoll]]
 * [[epoll_create|epoll_create]] 
 * [[epoll_ctl|epoll_ctl]] 
 * [[epoll_wait|epoll_wait]] 
