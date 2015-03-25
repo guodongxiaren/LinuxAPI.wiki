@@ -12,3 +12,7 @@ int creat(const char* pathname,mode_t mode);
 >stat是status的缩写
 
 >fcntl是file control的缩写
+
+##参数
+###flags
+flags字段使用POSIX的几个宏，此时必须包含头文件`<fcntl.h>`才行。
