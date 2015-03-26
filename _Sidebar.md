@@ -20,6 +20,7 @@
 * [[open|open]]
 * [[read|read]]
 * [[write|write]]
+- [[lseek|lseek]]
 * [[dup|dup]]
 - [x] [[基于数据流|ANSI_IO]] <kbd>ANSI C</kbd>
 
