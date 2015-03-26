@@ -18,3 +18,7 @@ off_t lseek(int fd, off_t offset, int whence);
 - SEEK_SET The offset is set to offset bytes.
 - SEEK_CUR The offset is set to its current location plus offset bytes.
 - SEEK_END The offset is set to the size of the file plus offset bytes.
+
+----------
+##fd的偏移量
+在内核中对一个文件描述符（fd）的偏移量只维护一个值，也就是说你用读写方式打开一个文件，如果先用read读取了n个字符，紧接着用write写入了n个字符，那么后来写入的n个字符并不是从文件第一个字符位置开始的，而是从n+1个字符位置开始的。所以通常我们需要使用lseek来使fd的偏移量置于文件开始位置。
