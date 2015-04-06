@@ -33,10 +33,10 @@ int fcntl(int fd, int cmd, ... /* arg */ );
 fcntf(fd,F_SETFD,FD_CLOEXEC);//设置该标志，但是其他标志就消失了。
 //良好的写法是：
 int oldflags = fcntl(fd,F_GETFD);
-oldflags |= FD_CLOSEXEC;//设置该标志
+oldflags |= FD_CLOEXEC;//设置该标志
 fcntl(fd,F_SETFD,oldflags);
 
 //如果要清除该标志
-oldflags &= ~FD_CLOSEXEC;
+oldflags &= ~FD_CLOEXEC;
 ```
 
