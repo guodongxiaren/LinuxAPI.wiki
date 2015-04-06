@@ -14,8 +14,8 @@ int fcntl(int fd, int cmd, ... /* arg */ );
 |常用cmd|arg|描述|
 |---|---|---
 |F_DUPFD||复制文件描述符
-|F_GETFD||获取文件描述符
-|F_SETFD||设置文件描述符
+|F_GETFD||获取文件描述符标签
+|F_SETFD||设置文件描述符标签
 |F_GETFL||获取文件状态标签
 |F_SETFL||设置文件状态标签
 |F_GETFLK||获取文件锁
