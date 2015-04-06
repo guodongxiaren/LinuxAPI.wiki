@@ -34,6 +34,7 @@
 |[[ftell|ftell]]|
 
 ####[[文件操作|文件操作]]
+* [[fcntl|fcntl]]
 * [[chown|chown]]
 * [[getcwd|getcwd]]
 * [[rename|rename]]
