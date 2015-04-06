@@ -20,6 +20,7 @@
 * [[read|read]]
 * [[write|write]]
 - [[lseek|lseek]]
+* [[fcntl|fcntl]]
 * [[dup|dup]]
 - [x] [[基于数据流|ANSI_IO]] <kbd>ANSI C</kbd>
 
@@ -33,7 +34,6 @@
 |[[ftell|ftell]]|
 
 ####[[文件操作|文件操作]]
-* [[fcntl|fcntl]]
 * [[chown|chown]]
 * [[getcwd|getcwd]]
 * [[rename|rename]]
