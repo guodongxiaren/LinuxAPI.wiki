@@ -6,19 +6,13 @@
 int dup(int oldfd);
 int dup2(int oldfd, int newfd);
 
-#define _GNU_SOURCE             /* See feature_test_macros(7) */
-#include <fcntl.h>              /* Obtain O_* constant definitions */
-#include <unistd.h>
-
-int dup3(int oldfd, int newfd, int flags);
 ```
-常用的是dup、dup2。
-
-    一个进程当前有哪些打开的文件描述符可以通过/proc/进程ID/fd目录查看
+另外还有dup3()，不常用。
 
 ##dup，dup2
 - dup参数是一个文件描述符，返回一个文件描述符，值是当前未使用的最小数字，指向的位置和参数相同。
 - dup2，可以自己指定要返回的文件描述的数值newfd，如果newfd是一个已经打开的文件描述符，则会将其关闭。
+
 ##dup2，fcntl
 ```c
 dup2(fd,fd2);
