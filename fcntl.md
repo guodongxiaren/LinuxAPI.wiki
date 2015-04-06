@@ -14,7 +14,7 @@ int fcntl(int fd, int cmd, ... /* arg */ );
 |常用cmd|arg|描述|
 |---|---|---
 |F_DUPFD||复制文件描述符
-|F_GETFD||获取文件描述符标签
+|F_GETFD|无|获取文件描述符标签
 |F_SETFD||设置文件描述符标签
 |F_GETFL||获取文件状态标签
 |F_SETFL||设置文件状态标签
@@ -32,7 +32,7 @@ int fcntl(int fd, int cmd, ... /* arg */ );
 ```c
 fcntf(fd,F_SETFD,FD_CLOEXEC);//设置该标志，但是其他标志就消失了。
 //良好的写法是：
-int oldflags = fcntl(fd,F_GETFD,0);
+int oldflags = fcntl(fd,F_GETFD);
 oldflags |= FD_CLOSEXEC;//设置该标志
 fcntl(fd,F_SETFD,oldflags);
 
