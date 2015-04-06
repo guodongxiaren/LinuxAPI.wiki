@@ -35,7 +35,11 @@ flags字段使用POSIX的几个宏，此时必须包含头文件`<fcntl.h>`才�
 |IO操作方式|描述
 |---|---
 |*O_APPEND*|把数据写到文件末尾
-|*O_NONBLOCK*|对文件的读/写，当无立即可用输入/输出不能立即写出时能以EAGAIN错误状态标志立即返回 
+|*O_NONBLOCK*|对文件的read()/write()，当无立即可用输入(或输出不能立即写出)时能以EAGAIN错误状态标志立即返回 
+|*O_ASYNC*|(异步)此标志被设置，文件描述符有输入数据时会生成SIGIO信号
+|*O_SYNC*|
+|*O_DSYNC*|
+|*O_RSYNC*|
 
 >`O_EXCL`的EXCL是Exclusive（排他的，专有的）的缩写
 >>如果在打开已有文件的时候，没有使用`O_TRUNC`参数，而只是将fd的偏移置为文件头，
