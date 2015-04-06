@@ -23,3 +23,18 @@ int fcntl(int fd, int cmd, ... /* arg */ );
 |F_SETLKW||类似**F_SETLK**，但等待完成
 |F_GETOWN||获取收到SIGIO信号的进程或进程组ID
 |F_SETOWN||设置接收SIGIO信号的进程或进程组ID
+
+##文件描述符标签
+文件描述符标签是一个整型，它的每一个二进制为，表明一种标志。  
+当前，只有一个标志**FD_CLOEXEC**，表明当执行exec()函数时，将关闭该文件描述符。默认情况下，此位是清除的，所以在执行exec()之后，之前的文件描述符会保留。  
+```c
+fcntf(fd,F_SETFD,FD_CLOEXEC);//设置该标志，但是其他标志就消失了。
+//良好的写法是：
+int oldflags = fcntl(fd,F_GETFD,0);
+oldflags |= FD_CLOSEXEC;//设置该标志
+fcntl(fd,F_SETFD,oldflags);
+
+//如果要清除该标志
+oldflags &= ~FD_CLOSEXEC;
+```
+
