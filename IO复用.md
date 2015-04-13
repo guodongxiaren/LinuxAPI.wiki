@@ -1,1 +1,0 @@
-Linux下实现I/O复用的系统调用主要有select、poll、epoll。
