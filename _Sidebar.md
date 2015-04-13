@@ -43,6 +43,7 @@
 
 ####[[进程控制|进程控制]]
 * [[fork|fork]]
+* [[vfork|vfork]]
 * [[exec系列函数|exec]]
 * [[wait|wait]]
 
