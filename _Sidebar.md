@@ -36,18 +36,17 @@
 ####文件与目录
 - [x] [[文件操作|文件操作]]
 * [[chown|chown]]
-* [[getcwd|getcwd]]
 * [[rename|rename]]
 * [[stat|stat]]
 * [[dirname|basename]]
 * [[basename|basename]]
 - [x] [[目录操作|目录操作]]
+* [[getcwd|getcwd]]
 
 ####[[进程控制|进程控制]]
-* [[fork|fork]]
-* [[vfork|vfork]]
-* [[exec系列函数|exec]]
-* [[wait|wait]]
+|[[fork|fork]]|[[vfork|vfork]]
+[[exec~|exec]]|
+|[[wait|wait]]|[[waitpid|waitpid]]
 
 ###----------[[进程通信|进程通信]]----------
 ####管道
