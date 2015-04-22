@@ -33,13 +33,15 @@
 |[[fseek|fseek-rewind#fseek]]|[[rewind|fseek-rewind#rewind]]
 |[[ftell|ftell]]|
 
-####[[文件操作|文件操作]]
+####文件与目录
+- [x] [[文件操作|文件操作]]
 * [[chown|chown]]
 * [[getcwd|getcwd]]
 * [[rename|rename]]
 * [[stat|stat]]
 * [[dirname|basename]]
 * [[basename|basename]]
+- [x] [[目录操作|目录操作]]
 
 ####[[进程控制|进程控制]]
 * [[fork|fork]]
