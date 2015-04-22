@@ -4,14 +4,12 @@
 </a>
 </div>
 ####[[时间与定时|时间]]
-- [x] ANSI C
-* [[time|time]]
-* [[difftime|difftime]]
-* [[localtime|localtime]]
-* [[ctime|ctime]]
-- [x] POSIX
-* [[gettimeofday|gettimeofday]]
-* [[getitimer|getitimer]]
+|ANSI C|POSIX
+|----|---
+|[[time|time]]|[[gettimeofday|gettimeofday]]
+|[[difftime|difftime]]|[[getitimer|getitimer]]
+|[[localtime|localtime]]
+|[[ctime|ctime]]
 
 ####[[系统管理|系统管理]]
 ####[[文件I/O|文件I O]]
