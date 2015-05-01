@@ -89,8 +89,8 @@
 - [x] [[线程同步|线程同步]]
 
 ####[[I/O复用|I/O复用]]
-- [[select|select]]
-- [[poll|poll]]
+- [[select|select]]<kbd>BSD</kbd>
+- [[poll|poll]]<kbd>System V</kbd>
 - [x] [[epoll|epoll]]
 * [[epoll_create|epoll_create]] 
 * [[epoll_ctl|epoll_ctl]] 
