@@ -14,7 +14,7 @@ int select(int nfds, fd_set *readfds, fd_set *writefds,
 ###timeout
 设置select()超时时间。
 - NULL: select()将无限等待
-- 非NULL： select()等待相应秒数，若无就绪则超时返回
+- 非NULL: select()等待相应秒数，若无就绪则超时返回
   - <kdb>特例</kbd>非NULL，但其值为0秒： select()检查完fd集合后立即返回
 
 这是个**值-结果参数**，select()成功返回时，内核将修改它的值为**剩余**的时间。
