@@ -13,8 +13,8 @@ int pthread_create(pthread_t *thread, const pthread_attr_t *attr,
 ###attr
 设置线程的属性，主要是栈相关的属性。
 ###start_routine
-start_routine是一个函数指针。指明了线程要执行的函数。
+start_routine是一个回调函数（函数指针实现）。指明了线程要执行的函数。
 ###arg
-start_routine函数执行时的参数（实参）。
+回调函数start_routine()执行时的参数（实参）。
 ##返回值
 成返回0，失败返回非0值。
