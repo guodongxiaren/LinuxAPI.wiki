@@ -73,6 +73,10 @@
 |[[msgrcv|msgsnd-msgrcv]]||[[shmdt|shmat-shmdt]]
 
 ####[[IPC对象|POSIX-IPC]] <kbd>POSIX</kbd>
+- [[消息队列|POSIX消息队列]]
+- [[信号量|POSIX信号量]]
+- [[共享内存|POSIX共享内存]]
+
 ####[[网络编程|网络编程]]
 |[[套接字结构|套接字结构]]|[[套接字函数|套接字函数]]
 |------|--------
