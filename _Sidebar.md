@@ -87,6 +87,9 @@
 * [[pthread_exit|pthread_exit]]
 * [[pthread_join|pthread_join]]
 - [x] [[线程同步|线程同步]]
+- [[互斥锁|互斥锁]]
+- [[条件变量|条件变量]]
+- [[POSIX信号量|POSIX信号量]]
 
 ####[[I/O复用|I/O复用]]
 - [[select|select]] <kbd>BSD</kbd>
