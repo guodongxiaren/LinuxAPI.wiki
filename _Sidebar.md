@@ -82,14 +82,16 @@
   * [[sockatmark|sockatmark]]
 
 ####[[多线程|线程]]
-- [x] 基本编程
-* [[pthread_create|pthread_create]]
-* [[pthread_exit|pthread_exit]]
-* [[pthread_join|pthread_join]]
-- [x] [[线程同步|线程同步]]
-- [[互斥锁|互斥锁]]
-- [[条件变量|条件变量]]
-- [[POSIX信号量|POSIX信号量]]
+-   基本编程
+  * [[pthread_create|pthread_create]]
+  * [[pthread_exit|pthread_exit]]
+  * [[pthread_join|pthread_join]]
+-  [[线程同步|线程同步]]
+  - [[互斥锁|互斥锁]]
+  - [[条件变量|条件变量]]
+  - [[读写锁|读写锁]]
+  - [[线程信号|线程信号]]
+  - [[POSIX信号量|POSIX信号量]]
 
 ####[[I/O复用|I/O复用]]
 - [[select|select]] <kbd>BSD</kbd>
