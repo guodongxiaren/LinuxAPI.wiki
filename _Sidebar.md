@@ -96,7 +96,7 @@
 ####[[I/O复用|I/O复用]]
 - [[select|select]] <kbd>BSD</kbd>
 - [[poll|poll]] <kbd>System V</kbd>
-- [x] [[epoll|epoll]]
-* [[epoll_create|epoll_create]] 
-* [[epoll_ctl|epoll_ctl]] 
-* [[epoll_wait|epoll_wait]] 
+- [[epoll模型|epoll]]
+  * [[epoll_create|epoll_create]] 
+  * [[epoll_ctl|epoll_ctl]] 
+  * [[epoll_wait|epoll_wait]] 
