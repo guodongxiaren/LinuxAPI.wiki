@@ -64,7 +64,7 @@
 * [[sigsuspend|sigsuspend]]
 * [[sigalstack|sigalstack]]
 
-####[[XSI IPC|XSI-IPC]]
+####[[IPC对象|XSI-IPC]] <kbd>System V</kbd>
 |[[消息队列|消息队列]]|[[信号量|信号量]]|[[共享内存|共享内存]]
 |:-----|:-------|:-------|
 |[[msgget|msgget]]|[[semget|semget]]|[[shmget|shmget]]
@@ -72,6 +72,7 @@
 |[[msgsnd|msgsnd-msgrcv]]|[[semop|semop]]|[[shmat|shmat-shmdt]]
 |[[msgrcv|msgsnd-msgrcv]]||[[shmdt|shmat-shmdt]]
 
+####[[IPC对象|POSIX-IPC]] <kbd>POSIX</kbd>
 ####[[网络编程|网络编程]]
 |[[套接字结构|套接字结构]]|[[套接字函数|套接字函数]]
 |------|--------
