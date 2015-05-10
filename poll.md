@@ -21,3 +21,12 @@ nfds_t是`unsigned long`类型，据《UNP》所言，该类型过大了。
 |fd|int|
 |events|short|
 |revents|short|
+events和revents都是`bit masks`。events是输入，revents是输出（返回），其取值可以是如下宏的按位或的结果：
+
+|常数|作为events的输入？|作为revents的输出|说明
+|---|-------|------|------
+|POLLIN|||有数据可读
+|POLLRDNORM|||等价于**POLLIN**
+|POLLRDBAND|||优先级带数据可读*（Linux不可用）*
+|POLLPRI|||高优先级数据可读
+|POLLRDHUP|||对等套接字关闭
