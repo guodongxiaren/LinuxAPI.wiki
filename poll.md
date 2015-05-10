@@ -1,3 +1,4 @@
+poll()和select()原理相同，但实现方式不同。select()用的更为频繁。
 ##函数原型
 ```c
 #include <poll.h>
@@ -11,6 +12,14 @@ int poll(struct pollfd *fds, nfds_t nfds, int timeout);
 nfds_t是`unsigned long`类型，据《UNP》所言，该类型过大了。
 ###timeout
 
+##返回值
+- 0： 表示超时返回
+- -1：表示出错
+- >0：表示就绪的的文件描述符的数量
+
+>poll()与select()返回正数时，其含义有差别：
+- select()： 如果同一个文件描述符在多个fd集（select有三个fd集合）中返回，则返回值也统计多次
+- poll()：即使同一个fd出现在多个pollfd元素的`revents`成员中，也只被统计一次。
 
 ----------
 ##pollfd
@@ -38,4 +47,8 @@ events和revents都是`bit masks`。events是输入，revents是输出（返回�
 |POLLHUP||√|发生挂起
 |POLLNVAL||√|（invalid）fd没有被打开
 
->- POLLRDBAND:
+>POLLRDHUP 从`Linux 2.6.17`开始被支持
+差异性：《UNP》中提到的POLLRDBAND其实并不被Linux支持；此外《UNP》中POLLIN与POLLRDNORM，POLLOUT与POLLWRNORM也并等价。  
+
+
+ 
