@@ -29,7 +29,7 @@ events和revents都是`bit masks`。events是输入，revents是输出（返回�
 |POLLRDNORM|√|√|等价于**POLLIN**
 |POLLPRI|√|√|高优先级数据可读
 |POLLRDHUP|√|√|对等套接字关闭
-|**输入事件bit位**|**作为events的输入？**|作为revents的输出**|**说明**
+|**输入事件bit位**|**作为events的输入？**|**作为revents的输出**|**说明**
 |POLLOUT|||普通数据可写
 |POLLWRNORM|||等价于**POLLOUT**
 |POLLWRBAND|||优先级数据可写
