@@ -11,6 +11,9 @@ int poll(struct pollfd *fds, nfds_t nfds, int timeout);
 ###nfds
 nfds_t是`unsigned long`类型，据《UNP》所言，该类型过大了。
 ###timeout
+- -1：永远等待
+- 0：不等待，立即返回
+- >0：等待指定数目的毫秒数
 
 ##返回值
 - 0： 表示超时返回
