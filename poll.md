@@ -7,7 +7,8 @@ int poll(struct pollfd *fds, nfds_t nfds, int timeout);
 ```
 ##参数
 ###fds
-[pollfd](#pollfd)结构的数组
+[pollfd](#pollfd)结构的数组。  
+检测每个结构中的fd对应的events事件是否就绪。在poll返回的时候将就绪情况写入到revents中。
 ###nfds
 nfds_t是`unsigned long`类型，据《UNP》所言，该类型过大了。
 ###timeout
