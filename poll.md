@@ -1,4 +1,4 @@
-poll()和select()原理相同，但实现方式不同。select()用的更为频繁。
+poll()和select()原理相同，但实现方式不同。select()用的更为频繁，但`据说`poll()效率更高，不过自`Linux 2.5.44`后被epoll取代。
 ##函数原型
 ```c
 #include <poll.h>
