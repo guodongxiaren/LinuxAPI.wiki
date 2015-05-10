@@ -36,6 +36,6 @@ events和revents都是`bit masks`。events是输入，revents是输出（返回�
 |**错误事件bit位**|**作为events的输入？**|**作为revents的输出**|**说明**
 |POLLERR||√|发生错误
 |POLLHUP||√|发生挂起
-|POLLNVAL||√|（invalid）文件描述符没有被打开
+|POLLNVAL||√|（invalid）fd没有被打开
 
 >- POLLRDBAND:
