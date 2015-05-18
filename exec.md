@@ -16,3 +16,10 @@ int execve(const char *path,const char *argv[],char *const envp[]);
 |v|vector|将命令的多个选项放到一个数组里，作为第二个参数|
 |p|path|在系统PATH变量的路径里搜索，无p字符的函数则需要给出可执行文件的全路径名|
 |e|enviroment|表示将一份新的环境变量传给他？|
+
+###样例
+```c
+execlp("ls", "ls", "-a", (char *)NULL);
+char *v[] = {"ls", "-a", NULL};
+execvp("ls", v);
+```
