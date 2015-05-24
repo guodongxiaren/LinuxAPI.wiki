@@ -34,7 +34,7 @@ nfds_t是`unsigned long`类型，据《UNP》所言，该类型过大了。
 |fd|int|
 |events|short|
 |revents|short|
-events和revents都是`bit masks`。events是输入，revents是输出（返回），其取值可以是如下宏的按位或的结果：
+events和revents都是`bit masks`。events是输入，revents是输出（返回），events由用户设置，revents在函数返回时被设置。其取值可以是如下宏的按位或的结果：
 
 |输入事件bit位|events的输入？|revents的结果？|说明
 |---|:-------:|:------:|:------:
