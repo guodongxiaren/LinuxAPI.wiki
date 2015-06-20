@@ -51,8 +51,8 @@ events和revents都是`bit masks`。events是输入，revents是输出（返回�
 |POLLHUP||√|发生挂起
 |POLLNVAL||√|（invalid）fd没有被打开
 
->POLLRDHUP 从`Linux 2.6.17`开始被支持
-差异性：《UNP》中提到的POLLRDBAND其实并不被Linux支持；此外《UNP》中POLLIN与POLLRDNORM，POLLOUT与POLLWRNORM也并等价。  
+>POLLRDHUP 从`Linux 2.6.17`开始被支持  
+差异性：《UNP》中提到的POLLRDBAND其实并不被Linux支持；此外《UNP》中POLLIN与POLLRDNORM，POLLOUT与POLLWRNORM也并非等价。  
 
 
  
