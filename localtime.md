@@ -15,3 +15,4 @@ time_t currentTime;
 time(&currentTime);
 t = localtime(&currentTime);
 ```
+**注意返回的tm的年份是从1900开始计数的，月份是从0开始计数的**
