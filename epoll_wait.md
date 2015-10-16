@@ -7,7 +7,7 @@ int epoll_wait(int epfd, struct epoll_event *events,
 ```
 ##参数
 ###events
-出参，记录准备好的fd
+出参，记录准备好的fd。该参数为向量（数组），由调用方分配空间。
 ###maxevents
 保存events的最大监听数量。
 ###timeout
