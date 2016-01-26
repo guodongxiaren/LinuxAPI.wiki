@@ -111,3 +111,5 @@
   * [[epoll_create|epoll_create]] 
   * [[epoll_ctl|epoll_ctl]] 
   * [[epoll_wait|epoll_wait]] 
+
+####[[异步IO(AIO)|AIO]]
