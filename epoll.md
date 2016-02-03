@@ -20,3 +20,5 @@ struct epoll_event {
     epoll_data_t data; /* User data variable */
 };
 ```
+##HINT
+epoll_create生成的epfd，是内核中epoll结构的唯一标识。**epoll结构不直接面向应用程序员**。它维持着每个epoll处理要监视的fd及其感兴趣事件。要修改它只能通过epoll_ctl。
