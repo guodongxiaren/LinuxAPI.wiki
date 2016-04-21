@@ -47,7 +47,7 @@
 ####[[进程控制|进程控制]]
 |[[fork|fork]]|[[vfork|vfork]]
 |---|---
-[[exec~|exec]]|
+[[exec~|exec]]|[[system|system]]
 |[[wait|wait]]|[[waitpid|waitpid]]
 
 --------------------
