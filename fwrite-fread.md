@@ -26,4 +26,4 @@ size_t fread(void *ptr,size_t size,size_t n,FILE *fp);
 ###参数
 与fwrite含义相同。
 ###返回值
-fread不区分文件结束和错误。如有必要，请使用[feof](feof)和[ferror](ferror)。
+fread不区分文件结束和错误。如有必要，请使用[feof](feof.md)和[ferror](ferror.md)。
