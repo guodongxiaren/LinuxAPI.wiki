@@ -1,5 +1,5 @@
-fwrite
--------
+#fwrite
+
 ###函数原型
 ```c
 #include <stdio.h>
