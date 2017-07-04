@@ -4,6 +4,7 @@
 </a>
 </div>
 #### [[时间与定时|时间]]
+
 |ANSI C|POSIX
 |----|---
 |[[time|time]]|[[gettimeofday|gettimeofday]]
@@ -45,6 +46,7 @@
 * [[getcwd|getcwd]]
 
 #### [[进程控制|进程控制]]
+
 |[[fork|fork]]|[[vfork|vfork]]
 |---|---
 [[exec~|exec]]|[[system|system]]
@@ -53,6 +55,7 @@
 --------------------
 ### [[进程通信|进程通信]]
 #### 管道
+
 |[[pipe|pipe]]|[[mkfifo|mkfifo]]|
 |------|--------
 
@@ -68,6 +71,7 @@
 * [[sigalstack|sigalstack]]
 
 #### [[IPC对象|XSI-IPC]] <kbd>System V</kbd>
+
 |[[消息队列|消息队列]]|[[信号量|信号量]]|[[共享内存|共享内存]]
 |:-----|:-------|:-------|
 |[[msgget|msgget]]|[[semget|semget]]|[[shmget|shmget]]
@@ -76,11 +80,13 @@
 |[[msgrcv|msgsnd-msgrcv]]||[[shmdt|shmat-shmdt]]
 
 #### [[IPC对象|POSIX-IPC]] <kbd>POSIX</kbd>
+
 - [[消息队列|POSIX消息队列]]
 - [[信号量|POSIX信号量]]
 - [[共享内存|POSIX共享内存]]
 
 #### [[网络编程|网络编程]]
+
 |[[套接字结构|套接字结构]]|[[套接字函数|套接字函数]]
 |------|--------
 |[[字节序转换|字节序转换函数]]|[[地址转换|地址转换函数]]
