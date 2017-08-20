@@ -1,11 +1,11 @@
-##函数原型
+## 函数原型
 ```c
 #include <sys/types.h>
 #include <unistd.h>
 
 off_t lseek(int fd, off_t offset, int whence);
 ```
-##参数
+## 参数
 - fd是文件描述符
 - offset是偏移量
 - whence是偏移量的基准位置。它的取值有三个
