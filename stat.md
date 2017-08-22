@@ -1,4 +1,4 @@
-##函数原型
+## 函数原型
 ```c
 #include <sys/types.h>
 #include <sys/stat.h>
@@ -13,7 +13,7 @@ int lstat(const char *path, struct stat *buf);
 * lstat检查符号链接时，检查的是符号链接本身
 * fstat功能与stat相同，不过它的参数是文件的描述符
 
-##返回值
+## 返回值
 成功返回**0**；失败返回**-1**，并设置相应errno的值。
 >结构体stat的内容
 ```c
