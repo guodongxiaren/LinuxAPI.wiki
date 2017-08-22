@@ -3,17 +3,17 @@
 
 pipe
 ----
-###函数原型
+### 函数原型
 ```c
 #include <unistd.h>
 
 int pipe(int pipefd[2]);
 ```
-###参数
+### 参数
     pipefd[0]  读端
     pipefd[1]  写端
  
-###返回值
+### 返回值
     0  成功
     -1 失败，并自动设置 errno
 ----
@@ -21,7 +21,7 @@ int pipe(int pipefd[2]);
 pipe2
 ----
 pipe2非POSIX标准，仅被Linux支持
-###函数原型
+### 函数原型
 ```c
 #include <unistd.h>
 #include <fcntl.h>
