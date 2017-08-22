@@ -1,6 +1,6 @@
 该函数的操作对象为信号量，而非信号量集合。这是一个原子操作。 
 为`semaphore operate`的缩写 
-##函数原型
+## 函数原型
 ```c
 #include <sys/types.h>
 #include <sys/ipc.h>
@@ -11,10 +11,10 @@ int semop(int semid, struct sembuf *sops, unsigned nsops);
 int semtimedop(int semid, struct sembuf *sops, unsigned nsops,
                struct timespec *timeout);
 ```
-##参数
-###semid
+## 参数
+### semid
 要操作的信号量集合标识符
-###sops
+### sops
 此结构体为：
 ```c
 struct sembuf {
@@ -33,10 +33,10 @@ struct sembuf {
   * IPC_NOWAIT：如果不能对信号量集合进行操作，则立即返回
   * SEM_UNDO：当进程退出后，该进程对sem进行的操作将撤销
 
-###nsops
+### nsops
 
 ----------
-###PV
+### PV
 信号量是最早出现的用来解决进程同步与互斥问题的机制。  
 P原语操作的动作是：
 
