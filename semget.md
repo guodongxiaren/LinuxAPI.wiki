@@ -3,7 +3,7 @@
 semget
 -----
 创建信号量结合
-###函数原型
+### 函数原型
 ```c
 #include <sys/types.h>
 #include <sys/ipc.h>
@@ -11,7 +11,7 @@ semget
 
 int semget(key_t key, int nsems, int semflg);
 ```
-###参数
+### 参数
 参数含义，与[msgget](msgget)类似，只是比它多了第二个参数。  
 * key为[ftok](ftok)函数创建。
 * nsems为创建的信号量的个数，每个信号量以数组方式存储。
