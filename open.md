@@ -1,5 +1,5 @@
 基于文件描述符的文件打开方式
-###函数原型
+### 函数原型
 ```c
 #include <sys/types.h>
 #include <sys/stat.h>
@@ -13,8 +13,8 @@ int creat(const char* pathname,mode_t mode);
 
 >fcntl是file control的缩写
 
-##参数
-###flags
+## 参数
+### flags
 flags字段使用POSIX的几个宏，此时必须包含头文件`<fcntl.h>`才行。
 可以是下面几个宏的逻辑或组合。这些宏共有三种类型：
 
