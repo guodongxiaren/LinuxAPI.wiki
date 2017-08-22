@@ -1,17 +1,17 @@
 创建共享内存，通过key返回id。
-##函数原型
+## 函数原型
 ```c
 #include <sys/ipc.h>
 #include <sys/shm.h>
 
 int shmget(key_t key, size_t size, int shmflg);
 ```
-##参数
-###key
+## 参数
+### key
 不消多说
-###size
+### size
 欲创建的共享内存段的大小
-###shmflg
+### shmflg
 共享内存段的创建标识：
 * 公共的IPC选项（在**/usr/include/linux/ipc.h中定义**）
   * `IPC_CREAT //如果不存在就创建`
