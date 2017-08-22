@@ -1,7 +1,7 @@
 Linux 异步IO
 >编译时链接实时库，使用选项 `-lrt`
 
-##aiocb<kbd>struct</kbd>
+## aiocb<kbd>struct</kbd>
 aiocb是"asynchronous  I/O  control  block"的缩写。
 ```c
 struct aiocb {
