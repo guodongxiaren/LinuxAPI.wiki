@@ -1,9 +1,9 @@
-##头文件
+## 头文件
 - semaphore.h
 - sys/stat.h
 - fcntl.h
 
-##常用函数
+## 常用函数
 |函数|说明
 |---|---
 |[[sem_open|sem_open]]|打开一个有名信号量
