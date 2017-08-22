@@ -1,5 +1,5 @@
 控制信号量集合、信号量
-##函数原型
+## 函数原型
 ```c
 #include <sys/types.h>
 #include <sys/ipc.h>
@@ -7,7 +7,7 @@
 
 int semctl(int semid, int semnum, int cmd, ...);
 ```
-##参数
+## 参数
 可以有三个参数，也可以有四个参数（利用的可变参数个数的函数定义）。
 * semid是信号量集合的标识符，一般由[semget](semget)函数返回。
 * semnum为集合中信号量的编号。
@@ -32,7 +32,7 @@ int semctl(int semid, int semnum, int cmd, ...);
 
 
 ------------
-###semun
+### semun
 ```
 union semun {
     int              val;    /* Value for SETVAL */
