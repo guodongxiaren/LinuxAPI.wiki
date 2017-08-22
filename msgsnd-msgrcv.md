@@ -1,8 +1,8 @@
 这是一对函数，用于消息队列的发送和接收
-###描述
+### 描述
 msgsnd函数用于将新的消息添加到消息队列的尾端。  
 msgrcv函数用于从消息队列中读取msqid指定的消息
-###函数原型
+### 函数原型
 ```c
 #include <sys/types.h>
 #include <sys/ipc.h>
@@ -13,7 +13,7 @@ int msgsnd(int msqid, const void *msgp, size_t msgsz, int msgflg);
 ssize_t msgrcv(int msqid, void *msgp, size_t msgsz, long msgtyp,
                       int msgflg);
 ```
-###参数
+### 参数
 #### msgsnd
 * msqid：消息队列标识符(由[msgget](msget)生成)
 * msgp：指向用户自定义的缓冲区（[msgp](#msgp)）
@@ -37,23 +37,23 @@ ssize_t msgrcv(int msqid, void *msgp, size_t msgsz, long msgtyp,
     * msqid从系统只能怪删除，当该情况发生时，返回-1，并将errno设为**EIDRM**。
     * 调用进程收到一个要捕获的信号，在这种情况下，未收到消息，并且调用进程按`signal(SIGTRAP)`中指定的方式恢复执行。
 
-###返回值
+### 返回值
 毋庸置疑，成功0，失败-1。  
 其他要注意的是，消息队列数据结构（msqid_ds类型）成员的变化：
-####msgsnd
+#### msgsnd
 成功时：
 * msg_qnum  以1为增量递增
 * msg_lspid 设置为调用进程的pid
 * msg_stime 设置为当前时间。
 
-####msgrcv
+#### msgrcv
 成功时：
 * msg_qnum  以1为增量递减
 * msg_lrpid 设置为调用进程的pid
 * msg_rtime 设置为当前时间。
 
 *************
-####msgp
+#### msgp
 该类型需要自己在编程时定义，用于存储消息的内容。  
 下面给出一个范例，注意，里面的名称随意。
 ```c
