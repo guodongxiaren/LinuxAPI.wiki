@@ -1,11 +1,11 @@
-##函数原型
+## 函数原型
 ```c
 #include <sys/epoll.h>
 
 int epoll_create(int size);
 
 ```
-##参数
+## 参数
 size参数自从Linux 2.6以后被忽略了。
 
 --------------------------------------
