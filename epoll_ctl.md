@@ -1,21 +1,21 @@
-##函数原型
+## 函数原型
 ```c
 #include <sys/epoll.h>
 
 int epoll_ctl(int epfd, int op, int fd, struct epoll_event *event);
 ```
-##参数
-###epfd
+## 参数
+### epfd
 是[[epoll_create|epoll_create]]的返回值。
-###op
+### op
 表示动作，它由三个宏来表示
 - EPOLL_CTL_ADD：注册新的fd到epfd中；
 - EPOLL_CTL_MOD：修改已经注册的fd的监听事件；
 - EPOLL_CTL_DEL：从epfd中删除一个fd；
 
-###fd
+### fd
 要监听的文件描述符
-###event
+### event
 可以是以下几个宏`逻辑或`的组合
 
 |宏|描述
