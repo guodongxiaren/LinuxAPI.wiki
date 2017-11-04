@@ -1,11 +1,10 @@
-Linux环境编程API
 <div align="center">
 <a href="home">
 <img src=http://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/NewTux.svg/150px-NewTux.svg.png />
 </a>
 </div>
 
-## 内容概要
+## Linux环境编程API
 C语言API包含`部分`标准C的API、POSIX标准的系统编程API(一些Linux独有的系统API会单独注明)。
 ## 头文件源码
 大部分头文件源码在`/usr/include`目录下。
