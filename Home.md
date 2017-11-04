@@ -36,8 +36,7 @@ Linux环境编程API
 * [getcwd](getcwd)
 
 
-
---------------------
+ 
 <div align="center">
 
 ### [IPC](进程通信) 进程间通信
@@ -87,7 +86,7 @@ Linux环境编程API
   * [sockatmark](sockatmark)
 
 
------------------------
+ 
 <div align="center">
 
 ### 并发编程
@@ -123,7 +122,7 @@ Linux环境编程API
 
 ### 4. [异步IO(AIO)](AIO)
 
------------------
+
 ## 其他
 ### [时间与定时](时间)
 
