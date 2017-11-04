@@ -15,7 +15,7 @@ Linux环境编程API
 ## [命令行](命令行)
 * [getopt](getopt)
 
-## [文件IO](文件I O)
+## [文件I O](文件IO)
 - [x] 基于文件描述符
 * [open](open)
 * [read](read)
