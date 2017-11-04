@@ -49,7 +49,12 @@ Linux环境编程API
 |[wait](wait)|[waitpid](waitpid)
 
 --------------------
-## [进程通信](进程通信)
+<div align="center">
+
+## [IPC](进程通信) 进程间通信
+
+</div>
+
 ## 管道
 
 |[pipe](pipe)|[mkfifo](mkfifo)|
