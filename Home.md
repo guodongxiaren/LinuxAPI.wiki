@@ -1,7 +1,4 @@
 Linux环境编程API
-
-# 目录
-
 ## [时间与定时](时间)
 
 |ANSI C|POSIX
