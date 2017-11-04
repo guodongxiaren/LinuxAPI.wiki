@@ -1,15 +1,19 @@
+Linux环境编程API
+
+## 目录
+
 #### [[时间与定时|时间]]
 
 |ANSI C|POSIX
 |----|---
-|[[time|time]]|[[gettimeofday|gettimeofday]]
-|[[difftime|difftime]]|[[getitimer|getitimer]]
-|[[localtime|localtime]]
-|[[ctime|ctime]]
+|[time](time)|[gettimeofday](gettimeofday)
+|[difftime](difftime)|[getitimer](getitimer)
+|[localtime](localtime)|
+|[ctime](ctime)|
 
 #### [[系统管理|系统管理]]
 #### [[命令行|命令行]]
-* [[getopt|getopt]]
+* [getopt](getopt)
 
 #### [[文件I/O|文件I O]]
 - [x] 基于文件描述符
@@ -21,14 +25,14 @@
 * [[dup|dup]]
 - [x] [[基于数据流|ANSI_IO]] <kbd>ANSI C</kbd>
 
-|[[fopen|fopen]]|[[fclose|fclose]]
+|[fopen](fopen)|[fclose](fclose)|
 |----------|----------|
-|[[fwrite|fwrite-fread#fwrite]]|[[fread|fwrite-fread#fread]]
-|[[fputc|fputc-fgetc#fputc]]|[[fgetc|fputc-fgetc#fgetc]]
-|[[fputs|fputs-fgets#fputs]]|[[fgets|fputs-fgets#fgets]]
-|[[feof|feof-ferror#feof]]|[[ferror|feof-ferror#ferror]]
-|[[fseek|fseek-rewind#fseek]]|[[rewind|fseek-rewind#rewind]]
-|[[ftell|ftell]]|
+|[fwrite](fwrite-fread#fwrite)|[fread](fwrite-fread#fread)
+|[fputc](fputc-fgetc#fputc)|[fgetc](fputc-fgetc#fgetc)
+|[fputs](fputs-fgets#fputs)|[fgets](fputs-fgets#fgets)
+|[feof](feof-ferror#feof)|[ferror](feof-ferror#ferror)
+|[fseek](fseek-rewind#fseek)|[rewind](fseek-rewind#rewind)
+|[ftell](ftell)|
 
 #### 文件与目录
 - [x] [[文件操作|文件操作]]
