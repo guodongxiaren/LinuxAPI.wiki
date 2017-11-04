@@ -52,7 +52,7 @@ Linux环境编程API
 |[wait](wait)|[waitpid](waitpid)
 
 --------------------
-### [进程通信|进程通信)
+### [进程通信](进程通信)
 #### 管道
 
 |[pipe](pipe)|[mkfifo](mkfifo)|
