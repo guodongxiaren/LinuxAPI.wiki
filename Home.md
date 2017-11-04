@@ -2,7 +2,7 @@ Linux环境编程API
 
 ## 目录
 
-#### [时间与定时|时间)
+#### [时间与定时](时间)
 
 |ANSI C|POSIX
 |----|---
@@ -11,19 +11,19 @@ Linux环境编程API
 |[localtime](localtime)|
 |[ctime](ctime)|
 
-#### [系统管理|系统管理)
-#### [命令行|命令行)
+#### [系统管理](系统管理)
+#### [命令行](命令行)
 * [getopt](getopt)
 
-#### [文件I/O|文件I O)
+#### [文件I/O](文件I O)
 - [x] 基于文件描述符
-* [open|open)
-* [read|read)
-* [write|write)
-- [lseek|lseek)
-* [fcntl|fcntl)
-* [dup|dup)
-- [x] [基于数据流|ANSI_IO) <kbd>ANSI C</kbd>
+* [open](open)
+* [read](read)
+* [write](write)
+- [lseek](lseek)
+* [fcntl](fcntl)
+* [dup](dup)
+- [x] [基于数据流](ANSI_IO) <kbd>ANSI C</kbd>
 
 |[fopen](fopen)|[fclose](fclose)|
 |----------|----------|
