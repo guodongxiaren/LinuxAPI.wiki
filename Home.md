@@ -1,16 +1,4 @@
 Linux环境编程API
-## [时间与定时](时间)
-
-|ANSI C|POSIX
-|----|---
-|[time](time)|[gettimeofday](gettimeofday)
-|[difftime](difftime)|[getitimer](getitimer)
-|[localtime](localtime)|
-|[ctime](ctime)|
-
-## [系统管理](系统管理)
-## [命令行](命令行)
-* [getopt](getopt)
 
 <div align="center">
 
@@ -134,3 +122,27 @@ Linux环境编程API
   * [epoll_wait](epoll_wait) 
 
 ### 4. [异步IO(AIO)](AIO)
+
+-----------------
+## 其他
+### [时间与定时](时间)
+
+|ANSI C|POSIX
+|----|---
+|[time](time)|[gettimeofday](gettimeofday)
+|[difftime](difftime)|[getitimer](getitimer)
+|[localtime](localtime)|
+|[ctime](ctime)|
+
+### [系统管理](系统管理)
+|函数|描述
+|----|-----
+|[uname](uname)|得到内核的名称和信息|
+|[getpwuid](getpwuid)|通过**uid**获得相应的结构体passwd
+|[getpwnam](getpwname)|通过**用户名**获得相应的结构体passwd
+|[getspnam](getspnam)|通过**用户名**获得结构体spwd（内包含密码）
+|[getgrgid](getgrgid)|通过**gid**获得相应的结构体group
+|[getgrnam](getgrnam)|通过**组名**获得相应的结构体group
+|[getenv](getenv)|获取系统环境变量的值
+### [命令行](命令行)
+* [getopt](getopt)
