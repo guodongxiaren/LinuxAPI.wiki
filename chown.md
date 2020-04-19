@@ -13,3 +13,6 @@ int lchown(const char *path, uid_t owner, gid_t group);
 * lchown修改符号链接时，修改的是符号链接权限。
 * chown修改符号链接时，修改符号链接指向的文件的权限。 
 * fchown修改符号连接时，行为和chown相同。只不过它的参数是文件的描述符。
+
+### 返回值
+0 成功； -1 失败
