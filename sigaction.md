@@ -28,7 +28,7 @@ struct sigaction {
 ```
 #### sa_handler
 是一个函数指针，其含义与 signal 函数中的信号处理函数类似。  
-####sa_sigaction
+#### sa_sigaction
 是另一个信号处理函数，它有三个参数，可以获得关于信号的更详细的信息。当 sa_flags 成员的值包含了 SA_SIGINFO 标志时，系统将使用 sa_sigaction 函数作为信号处理函数，否则使用 sa_handler 作为信号处理函数。
 >在某些系统中，成员 sa_handler 与 sa_sigaction 被放在联合体中，因此使用时不要同时设置。
 
